@@ -1,0 +1,1 @@
+{"name":"小猫出行 · 旅行助手","short_name":"小猫出行","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#EEF1F6","theme_color":"#2F5BEA","icons":[{"src":"cat-touch-180.png","sizes":"180x180","type":"image/png","purpose":"any"},{"src":"cat-trip-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
